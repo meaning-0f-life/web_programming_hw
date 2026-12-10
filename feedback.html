@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь — Артём Мурадян</title>
+</head>
+<body>
+    <header>
+        <h1>Обратная связь</h1>
+        <p>Буду рад вопросам и предложениям</p>
+        <nav>
+            <a href="index.html">Главная</a> |
+            <a href="feedback.html">Обратная связь</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Написать мне</h2>
+            <p>Заполни форму, чтобы оставить сообщение.</p>
+
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Имя:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Как к тебе обращаться?" required>
+                </p>
+                <p>
+                    <label for="email">Электронная почта:</label><br>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </p>
+                <p>
+                    <label for="topic">Тема сообщения:</label><br>
+                    <select id="topic" name="topic">
+                        <option value="question">Вопрос</option>
+                        <option value="study">Учёба</option>
+                        <option value="project">Совместный проект</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Как лучше ответить?</legend>
+                    <label><input type="radio" name="reply" value="email" checked> По почте</label>
+                    <label><input type="radio" name="reply" value="other"> Не важно</label>
+                </fieldset>
+                <p>
+                    <label for="message">Сообщение:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="40" placeholder="Текст сообщения..." required></textarea>
+                </p>
+                <p>
+                    <label><input type="checkbox" name="agreement" required> Подтверждаю отправку формы</label>
+                </p>
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 · Артём Мурадян</p>
+        <p><a href="index.html">Вернуться на главную</a></p>
+    </footer>
+</body>
+</html>
