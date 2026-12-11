@@ -149,11 +149,11 @@
             const boat = document.createElement('div');
             boat.className = 'pixel-boat';
 
+            const scale = 0.6 + Math.random() * 0.6;
+
             boat.style.top = Math.random() * 85 + 5 + '%';
-            boat.style.animationDuration = 25 + Math.random() * 25 + 's';
-            boat.style.animationDelay = -Math.random() * 30 + 's';
-            boat.style.setProperty('--scale', 0.6 + Math.random() * 0.6);
             boat.style.opacity = 0.45 + Math.random() * 0.4;
+            boat.style.transform = `scale(${scale})`;
 
             boat.innerHTML = `
                 <svg viewBox="0 0 42 32" width="42" height="32">
@@ -167,6 +167,19 @@
             `;
 
             boats.appendChild(boat);
+
+            boat.animate(
+                [
+                    { left: '-70px' },
+                    { left: (boats.clientWidth + 70) + 'px' }
+                ],
+                {
+                    duration: 25000 + Math.random() * 25000,
+                    iterations: Infinity,
+                    easing: 'linear',
+                    delay: -Math.random() * 30000
+                }
+            );
         }
     </script>
     
