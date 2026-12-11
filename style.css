@@ -391,10 +391,3 @@ input[required], textarea[required] {
     image-rendering: pixelated;
     shape-rendering: crispEdges;
 }
-
-@media (prefers-reduced-motion: reduce) {
-    .pixel-boat {
-        animation: none;
-        display: none;
-    }
-}
