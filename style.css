@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -337,4 +336,65 @@ input[required], textarea[required] {
     table { font-size: 13px; }
     th, td { padding: 11px 9px; }
     footer { flex-direction: column; gap: 5px; }
+}
+
+/* Кораблики на главной странице */
+
+.intro-with-boats {
+    position: relative;
+    isolation: isolate;
+}
+
+#boats {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.pixel-boat {
+    position: absolute;
+    left: 0;
+    animation: sailing linear infinite;
+    image-rendering: pixelated;
+    scale: var(--scale);
+}
+
+@keyframes sailing {
+    from {
+        translate: -70px 0;
+    }
+    to {
+        translate: calc(100% + 1120px) 0;
+    }
+}
+
+/* Остров на странице обратной связи */
+
+.island {
+    position: absolute;
+    bottom: -150px;
+    left: -20px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.island svg {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+    shape-rendering: crispEdges;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pixel-boat {
+        animation: none;
+        display: none;
+    }
 }

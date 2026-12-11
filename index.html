@@ -30,7 +30,8 @@
     </header>
 
     <main>
-        <section class="intro">
+        <section class="intro intro-with-boats">
+            <div id="boats"></div>
             <div class="intro-copy">
                 <p class="eyebrow">ОБО МНЕ / 2026</p>
                 <h2>Привет! Это моя страница<span class="dot">.</span></h2>
@@ -44,6 +45,28 @@
                      alt="Здание МИЭМ ВШЭ">
                 <figcaption>ВШЭ — место, где я изучаю математику и развиваюсь в технологиях.</figcaption>
             </figure>
+        </section>
+
+        <section>
+            <h2>Где я учусь</h2>
+            <p>
+                Московский институт электроники и математики им. А. Н. Тихонова
+                (МИЭМ НИУ ВШЭ).
+                <a href="https://miem.hse.ru/" target="_blank" rel="noopener">
+                    Сайт института
+                </a>
+            </p>
+
+            <div id="mapid">
+                <iframe
+                    src="https://yandex.ru/map-widget/v1/?ll=37.4099802%2C55.8034302&z=15&pt=37.4099802,55.8034302,pm2rdm"
+                    width="100%"
+                    height="400"
+                    frameborder="0"
+                    allowfullscreen="true"
+                    style="border-radius: 12px; display: block;">
+                </iframe>
+            </div>
         </section>
 
         <section class="content-section">
@@ -118,5 +141,34 @@
         <span>© 2026 · Артём Мурадян</span>
         <a href="feedback.html">Обратная связь ↗</a>
     </footer>
+
+    <script>
+        const boats = document.getElementById('boats');
+
+        for (let i = 0; i < 7; i++) {
+            const boat = document.createElement('div');
+            boat.className = 'pixel-boat';
+
+            boat.style.top = Math.random() * 85 + 5 + '%';
+            boat.style.animationDuration = 25 + Math.random() * 25 + 's';
+            boat.style.animationDelay = -Math.random() * 30 + 's';
+            boat.style.setProperty('--scale', 0.6 + Math.random() * 0.6);
+            boat.style.opacity = 0.45 + Math.random() * 0.4;
+
+            boat.innerHTML = `
+                <svg viewBox="0 0 42 32" width="42" height="32">
+                    <rect x="19" y="2" width="2" height="23" fill="#2d5a8c"/>
+                    <rect x="21" y="4" width="13" height="17" fill="#ffffff"/>
+                    <rect x="7" y="9" width="12" height="12" fill="#f0f8ff"/>
+                    <rect x="21" y="0" width="5" height="3" fill="#ff6666"/>
+                    <rect x="5" y="24" width="33" height="4" fill="#4a7bab"/>
+                    <rect x="9" y="28" width="25" height="2" fill="#2d5a8c"/>
+                </svg>
+            `;
+
+            boats.appendChild(boat);
+        }
+    </script>
+    
 </body>
 </html>
