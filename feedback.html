@@ -1,36 +1,60 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Обратная связь — Артём Мурадян</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-note { color: var(--muted); font-size: 14px; }
+        fieldset label + label { margin-left: 16px; }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Обратная связь</h1>
-        <p>Буду рад вопросам и предложениям</p>
-        <nav>
-            <a href="index.html">Главная</a> |
-            <a href="feedback.html">Обратная связь</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <img class="avatar"
+                 src="https://avatars.githubusercontent.com/u/173720477?s=400&u=a319cac48482a334493aec077e1a2ad780cad669&v=4"
+                 alt="Аватар GitHub">
+            <div class="header-info">
+                <h1>Обратная связь</h1>
+                <p>Буду рад вопросам и предложениям</p>
+            </div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a class="active" href="feedback.html">Обратная связь</a>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section>
+    <main class="feedback-main">
+        <section class="feedback-intro">
+            <p class="eyebrow">НА СВЯЗИ</p>
+            <h2>Есть идея?<br>Давай обсудим<span class="dot">.</span></h2>
+            <p>Заполни форму, чтобы оставить сообщение. Буду рад вопросам об учёбе, проектах и возможном сотрудничестве.</p>
+            <div class="contact-mark">AM.</div>
+        </section>
+
+        <section class="form-section">
             <h2>Написать мне</h2>
-            <p>Заполни форму, чтобы оставить сообщение.</p>
+            <p class="form-note">Поля, отмеченные звёздочкой, обязательны для заполнения.</p>
 
             <form action="#" method="post">
                 <p>
-                    <label for="name">Имя:</label><br>
-                    <input type="text" id="name" name="name" placeholder="Как к тебе обращаться?" required>
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Как к тебе обращаться?" required style="margin-top: 8px;">
                 </p>
+
                 <p>
-                    <label for="email">Электронная почта:</label><br>
-                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="name@example.com" required>
                 </p>
+
                 <p>
-                    <label for="topic">Тема сообщения:</label><br>
+                    <label for="topic">Тема сообщения</label>
                     <select id="topic" name="topic">
                         <option value="question">Вопрос</option>
                         <option value="study">Учёба</option>
@@ -38,26 +62,31 @@
                         <option value="other">Другое</option>
                     </select>
                 </p>
+
                 <fieldset>
                     <legend>Как лучше ответить?</legend>
                     <label><input type="radio" name="reply" value="email" checked> По почте</label>
                     <label><input type="radio" name="reply" value="other"> Не важно</label>
                 </fieldset>
+
                 <p>
-                    <label for="message">Сообщение:</label><br>
-                    <textarea id="message" name="message" rows="6" cols="40" placeholder="Текст сообщения..." required></textarea>
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="6"
+                              placeholder="Текст сообщения..." required></textarea>
                 </p>
-                <p>
+
+                <p class="agreement">
                     <label><input type="checkbox" name="agreement" required> Подтверждаю отправку формы</label>
                 </p>
-                <button type="submit">Отправить</button>
+
+                <button type="submit">Отправить сообщение <span>↗</span></button>
             </form>
         </section>
     </main>
 
     <footer>
-        <p>© 2026 · Артём Мурадян</p>
-        <p><a href="index.html">Вернуться на главную</a></p>
+        <span>© 2026 · Артём Мурадян</span>
+        <a href="index.html">Вернуться на главную ↗</a>
     </footer>
 </body>
 </html>

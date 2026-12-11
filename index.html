@@ -1,108 +1,122 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Артём Мурадян — студент ВШЭ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .intro h2 { max-width: 650px; }
+        nav a + a { margin-left: 18px; }
+        .project:nth-of-type(2) { border-left: 3px solid var(--accent); }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Артём Мурадян</h1>
-        <p>Студент прикладной математики ВШЭ · Machine Learning · Data Science</p>
-        <nav>
-            <a href="index.html">Главная</a> |
-            <a href="feedback.html">Обратная связь</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <img class="avatar"
+                 src="https://avatars.githubusercontent.com/u/173720477?s=400&u=a319cac48482a334493aec077e1a2ad780cad669&v=4"
+                 alt="Аватар GitHub">
+            <div class="header-info">
+                <h1>Артём Мурадян</h1>
+                <p>Студент прикладной математики ВШЭ · Machine Learning · Data Science</p>
+            </div>
+            <nav>
+                <a class="active" href="index.html">Главная</a>
+                <a href="feedback.html">Обратная связь</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <section>
-            <h2>Привет! Это моя страница</h2>
-            <figure>
+        <section class="intro">
+            <div class="intro-copy">
+                <p class="eyebrow">ОБО МНЕ / 2026</p>
+                <h2>Привет! Это моя страница<span class="dot">.</span></h2>
+                <p>Меня зовут <strong>Артём</strong>, я учусь на четвёртом курсе направления «Прикладная математика» в Высшей школе экономики. Больше всего меня интересуют машинное обучение, анализ данных и применение математических методов к реальным задачам.</p>
+                <p>Мне нравится не только обучать модели, но и разбираться, как устроена задача целиком: от сбора и обработки данных до проверки результата и его практического применения.</p>
+                <a class="text-link" href="feedback.html">Связаться со мной ↗</a>
+            </div>
+
+            <figure class="campus">
                 <img src="https://www.hse.ru/data/2022/06/16/1856323284/3%D0%9C%D0%98%D0%AD%D0%9C_%D0%9C_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2.png"
-                     alt="МИЭМ" width="600">
+                     alt="Здание МИЭМ ВШЭ">
                 <figcaption>ВШЭ — место, где я изучаю математику и развиваюсь в технологиях.</figcaption>
             </figure>
-            <p>Меня зовут <strong>Артём</strong>, я учусь на четвёртом курсе направления «Прикладная математика»
-                в Высшей школе экономики. Больше всего меня интересуют машинное обучение, анализ данных
-                и применение математических методов к реальным задачам.</p>
-            <p>Мне нравится не только обучать модели, но и разбираться,
-                как устроена задача целиком: от сбора и обработки данных до проверки результата и его
-                практического применения.</p>
         </section>
 
-        <section>
+        <section class="content-section">
+            <p class="eyebrow">01 / НАПРАВЛЕНИЯ</p>
             <h2>Чем я занимаюсь</h2>
-            <ul>
-                <li><strong>Machine Learning:</strong> работаю с моделями, анализом данных и компьютерным зрением.</li>
-                <li><strong>Разработка:</strong> использую Python, C++, SQL, Git и инструменты для работы с сервисами.</li>
-                <li><strong>Исследования:</strong> участвую в проектах на стыке машинного обучения и автономного транспорта.</li>
+            <ul class="focus-list">
+                <li><strong>Machine Learning</strong><span>Модели, анализ данных и компьютерное зрение.</span></li>
+                <li><strong>Разработка</strong><span>Python, C++, SQL, Git и инструменты для работы с сервисами.</span></li>
+                <li><strong>Исследования</strong><span>Проекты на стыке машинного обучения и автономного транспорта.</span></li>
             </ul>
         </section>
 
-        <section>
+        <section class="content-section">
+            <p class="eyebrow">02 / В РАБОТЕ</p>
             <h2>Мои проекты</h2>
-            <article>
-                <h3>Прогнозирование ключевой ставки ЦБ РФ</h3>
-                <p>Разработал Telegram-бота, который собирает данные и новости Банка России, а затем использует
-                    языковые модели для анализа информации и подготовки прогноза.</p>
-                <p><a href="https://github.com/meaning-0f-life/ForecasterCBR" target="_blank" rel="noopener">Код проекта на GitHub</a> ·
-                    <a href="https://t.me/cbrforecastbot" target="_blank" rel="noopener">Открыть бота</a></p>
-            </article>
-            <article>
-                <h3>Исследование безопасности беспилотных автомобилей</h3>
-                <p>Участвую в проекте CAVISE: работаю над интеграцией инструментов для моделирования
-                    и обнаружения атак на данные LiDAR в системах совместного восприятия.</p>
-                <p><a href="https://github.com/meaning-0f-life/OpenCDA/tree/main/opencda/core/common/advcp"
-                      target="_blank" rel="noopener">Посмотреть реализацию</a></p>
-            </article>
-            <article>
-                <h3>Машинное обучение и анализ данных</h3>
-                <p>Также занимаюсь собственными проектами по кластеризации, поиску аномалий,
-                    рекомендательным системам и обработке данных.</p>
-                <p><a href="https://github.com/meaning-0f-life" target="_blank" rel="noopener">Мой GitHub</a></p>
-            </article>
+            <div class="projects">
+                <article class="project">
+                    <span class="project-number">01</span>
+                    <div>
+                        <h3>Прогнозирование ключевой ставки ЦБ РФ</h3>
+                        <p>Разработал Telegram-бота, который собирает данные и новости Банка России, а затем использует языковые модели для анализа информации и подготовки прогноза.</p>
+                        <a href="https://github.com/meaning-0f-life/ForecasterCBR" target="_blank" rel="noopener">Код проекта на GitHub ↗</a>
+                        <a href="https://t.me/cbrforecastbot" target="_blank" rel="noopener">Открыть бота ↗</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <span class="project-number">02</span>
+                    <div>
+                        <h3>Исследование безопасности беспилотных автомобилей</h3>
+                        <p>Участвую в проекте CAVISE: работаю над интеграцией инструментов для моделирования и обнаружения атак на данные LiDAR в системах совместного восприятия.</p>
+                        <a href="https://github.com/meaning-0f-life/OpenCDA/tree/main/opencda/core/common/advcp" target="_blank" rel="noopener">Посмотреть реализацию ↗</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <span class="project-number">03</span>
+                    <div>
+                        <h3>Машинное обучение и анализ данных</h3>
+                        <p>Также занимаюсь собственными проектами по кластеризации, поиску аномалий, рекомендательным системам и обработке данных.</p>
+                        <a href="https://github.com/meaning-0f-life" target="_blank" rel="noopener">Мой GitHub ↗</a>
+                    </div>
+                </article>
+            </div>
         </section>
 
-        <section>
+        <section class="content-section">
+            <p class="eyebrow">03 / ПУТЬ</p>
             <h2>Опыт и образование</h2>
-            <table border="1">
+            <table>
                 <caption>Основные этапы</caption>
                 <thead>
-                    <tr>
-                        <th>Место</th>
-                        <th>Чем занимался</th>
-                    </tr>
+                    <tr><th>Место</th><th>Чем занимался</th></tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td>ВШЭ, прикладная математика</td>
-                        <td>Изучаю математические методы, алгоритмы и анализ данных</td>
-                    </tr>
-                    <tr>
-                        <td>X5 Tech</td>
-                        <td>Работал с A/B-тестами, оценкой инициатив и бизнес-задачами</td>
-                    </tr>
-                    <tr>
-                        <td>YSDA — Agents Week</td>
-                        <td>Изучал создание и запуск ИИ-агентов на базе LangChain и LangGraph</td>
-                    </tr>
+                    <tr><td>ВШЭ, прикладная математика</td><td>Изучаю математические методы, алгоритмы и анализ данных</td></tr>
+                    <tr><td>X5 Tech</td><td>Работал с A/B-тестами, оценкой инициатив и бизнес-задачами</td></tr>
+                    <tr><td>YSDA — Agents Week</td><td>Изучал создание и запуск ИИ-агентов на базе LangChain и LangGraph</td></tr>
                 </tbody>
             </table>
         </section>
 
-        <section>
+        <section class="closing">
+            <p class="eyebrow">04 / ДАЛЬШЕ</p>
             <h2>Немного о планах</h2>
-            <p>Хочу продолжать развиваться в Data Science и исследовательской работе, пробовать новые
-                подходы и создавать проекты, которые решают реальные задачи. Особенно интересны области,
-                где пересекаются математика, машинное обучение и инженерия.</p>
+            <p>Хочу продолжать развиваться в Data Science и исследовательской работе, пробовать новые подходы и создавать проекты, которые решают реальные задачи. Особенно интересны области, где пересекаются математика, машинное обучение и инженерия.</p>
             <p>Если тебе близки эти темы или есть идея для совместного проекта — <a href="feedback.html">напиши мне</a>.</p>
         </section>
     </main>
 
     <footer>
-        <p>© 2026 · Артём Мурадян</p>
-        <p><a href="feedback.html">Обратная связь</a></p>
+        <span>© 2026 · Артём Мурадян</span>
+        <a href="feedback.html">Обратная связь ↗</a>
     </footer>
 </body>
 </html>
