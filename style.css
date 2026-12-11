@@ -353,9 +353,22 @@ input[required], textarea[required] {
     z-index: -1;
 }
 
+.intro-with-boats {
+    position: relative;
+    isolation: isolate;
+}
+
+#boats {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
 .pixel-boat {
     position: absolute;
-    left: 0;
+    left: -60px;
     animation: sailing linear infinite;
     image-rendering: pixelated;
     scale: var(--scale);
@@ -363,10 +376,10 @@ input[required], textarea[required] {
 
 @keyframes sailing {
     from {
-        translate: -70px 0;
+        left: -60px;
     }
     to {
-        translate: calc(100% + 1120px) 0;
+        left: calc(100% + 60px);
     }
 }
 
