@@ -135,6 +135,36 @@
             <p>Хочу продолжать развиваться в Data Science и исследовательской работе, пробовать новые подходы и создавать проекты, которые решают реальные задачи. Особенно интересны области, где пересекаются математика, машинное обучение и инженерия.</p>
             <p>Если тебе близки эти темы или есть идея для совместного проекта — <a href="feedback.html">напиши мне</a>.</p>
         </section>
+
+        <section class="content-section">
+            <p class="eyebrow">05 / ОБЩЕНИЕ</p>
+            <h2>Написать мне</h2>
+            <p>Здесь можно немного пообщаться со мной. Чат демонстрационный, поэтому сообщения никуда не отправляются.</p>
+
+            <div class="chat">
+                <div class="chat-header">
+                    <img src="https://avatars.githubusercontent.com/u/173720477?s=400&u=a319cac48482a334493aec077e1a2ad780cad669&v=4" alt="Артём">
+                    <div>
+                        <strong>Артём Мурадян</strong>
+                        <span>Онлайн · виртуальный чат</span>
+                    </div>
+                </div>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message received">
+                        Привет! Рад видеть тебя здесь. О чём хочешь поговорить?
+                    </div>
+                </div>
+
+                <div class="chat-input">
+                    <input type="text" id="chatInput" placeholder="Напиши сообщение..." autocomplete="off">
+                    <button type="button" id="sendMessage">Отправить</button>
+                    <button type="button" id="recordVoice" class="voice-button" title="Записать голосовое">🎙</button>
+                </div>
+                <p id="recordStatus" class="record-status">Можно также отправить голосовое сообщение</p>
+            </div>
+        </section>
+
     </main>
 
     <footer>
@@ -142,46 +172,7 @@
         <a href="feedback.html">Обратная связь ↗</a>
     </footer>
 
-    <script>
-        const boats = document.getElementById('boats');
-
-        for (let i = 0; i < 7; i++) {
-            const boat = document.createElement('div');
-            boat.className = 'pixel-boat';
-
-            const scale = 0.6 + Math.random() * 0.6;
-
-            boat.style.top = Math.random() * 85 + 5 + '%';
-            boat.style.opacity = 0.45 + Math.random() * 0.4;
-            boat.style.transform = `scale(${scale})`;
-
-            boat.innerHTML = `
-                <svg viewBox="0 0 42 32" width="42" height="32">
-                    <rect x="19" y="2" width="2" height="23" fill="#2d5a8c"/>
-                    <rect x="21" y="4" width="13" height="17" fill="#ffffff"/>
-                    <rect x="7" y="9" width="12" height="12" fill="#f0f8ff"/>
-                    <rect x="21" y="0" width="5" height="3" fill="#ff6666"/>
-                    <rect x="5" y="24" width="33" height="4" fill="#4a7bab"/>
-                    <rect x="9" y="28" width="25" height="2" fill="#2d5a8c"/>
-                </svg>
-            `;
-
-            boats.appendChild(boat);
-
-            boat.animate(
-                [
-                    { left: '-70px' },
-                    { left: (boats.clientWidth + 70) + 'px' }
-                ],
-                {
-                    duration: 25000 + Math.random() * 25000,
-                    iterations: Infinity,
-                    easing: 'linear',
-                    delay: -Math.random() * 30000
-                }
-            );
-        }
-    </script>
+    <script src="chat.js"></script>
     
 </body>
 </html>
